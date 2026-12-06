@@ -1,0 +1,18 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+*.zip
+
+# local settings and the legacy Tk / console prototypes
+settings.json
+sc_gui.pyw
+sc_mapper.py
+start-console.cmd
+scmapper/render.py
+scmapper/ui_app.py
+scmapper/ui_remap.py
+scmapper/ui_schema.py
+scmapper/ui_widgets.py
