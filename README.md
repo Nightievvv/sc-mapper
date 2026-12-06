@@ -9,6 +9,8 @@ Epic, emulators, anything with XInput).
 
 Interface languages: English, Русский, Deutsch, Français, Español, Português, 简体中文.
 
+![Trackpad settings](docs/screenshots/trackpad.png)
+
 ---
 
 ## Download and install
@@ -26,6 +28,19 @@ Updates install from inside the app: **Settings › About › Check for updates*
 on every start.
 
 Requirements: Windows 10/11 x64, a Steam Controller (2015) with its USB dongle or a USB cable.
+
+---
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Gyro with activation buttons picked on a schema](docs/screenshots/gyro.png) | ![Button actions with double-press turbo](docs/screenshots/buttons.png) |
+| **Gyro:** output, activation buttons, filtering | **Buttons:** several actions per input, double-press turbo |
+| ![Button combinations](docs/screenshots/combos.png) | ![Calibration](docs/screenshots/calibration.png) |
+| **Combos:** modifier + button runs an action | **Calibration:** pad rotation, stick, jitter, gyro |
+| ![Settings and About](docs/screenshots/settings.png) | ![Trackpad modes](docs/screenshots/trackpad.png) |
+| **Settings:** language, Steam, updates, ViGEmBus, changelog | **Trackpad:** modes, soft start, trackball, edge ring |
 
 ---
 
